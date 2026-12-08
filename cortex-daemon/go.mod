@@ -3,7 +3,7 @@ module github.com/tpt-solutions/tpt-pwa/cortex-daemon
 go 1.26.0
 
 require (
-	github.com/coder/websocket v1.8.15
+	github.com/coder/websocket v1.8.16
 	github.com/fsnotify/fsnotify v1.10.1
 	modernc.org/sqlite v1.63.0
 )
