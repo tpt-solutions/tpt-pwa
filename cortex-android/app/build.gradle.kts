@@ -57,7 +57,7 @@ dependencies {
     // WebSocket client for the JSON-RPC bridge to the in-process daemon
     // (docs/jsonrpc-contract.md).
     implementation("com.squareup.okhttp3:okhttp:5.5.1")
-    implementation("androidx.core:core-ktx:1.19.1")
+    implementation("androidx.core:core-ktx:1.20.0")
     implementation("androidx.appcompat:appcompat:1.8.0")
     implementation("androidx.webkit:webkit:1.18.0")
 
